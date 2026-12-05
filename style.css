@@ -2,11 +2,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
 
 :root {
-    --marfim: #F8F4EC;
-    --champagne: #E9DFCF;
-    --dourado: #B58A55;
-    --marrom: #98744D;
-    --preto: #292724;
+    --fundo: #FFF3C9;
+    --dourado: #A77B50;
+    --marrom: #725137;
+    --texto: #3D332A;
+    --detalhes: #D9B985;
+    --branco: #FFFFFF;
 }
 * {
     margin: 0;
@@ -17,7 +18,8 @@ body {
     width: 100%;
     max-width: 400px;
     margin: 0 auto;
-    background-color: rgba(233, 205, 82, 0.301);
+    background-color: var(--fundo);
+    color: var(--texto);
     
 }
 
@@ -25,11 +27,13 @@ main {
     text-align: center; 
     min-height: 100vh;
     font-family: 'Montserrat', sans-serif;
-    
+   
+      
 }
 
 .imagem_top {
-    width: 300px;
+    width: 400px;   
+      
 }
 
 main h1 {
@@ -37,7 +41,7 @@ main h1 {
     padding-bottom: 25px;
     font-weight: 300;
     letter-spacing: 6px;
-    color: var(--dourado);
+    color: var(--marrom);
 }
 
 main img {
@@ -46,11 +50,29 @@ main img {
 }
 
 main h2 {
-    margin: 20px 0px 10px 0px;
+    margin-bottom: 10px;
     letter-spacing: 3px;
-    color: var(--marrom);
+    color: var(--dourado);
     font-size: 60px;
     font-family: 'Dancing Script', cursive;
-   
     
+}
+
+main h3 {
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: var(--texto);
+}
+
+main button {
+    border: none;
+    background-color: var(--dourado);
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    color: white;
+}
+
+main p {
+    color: var(--texto);
 }
