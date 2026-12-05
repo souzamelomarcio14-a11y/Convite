@@ -17,7 +17,7 @@
 body {
     width: 100%;
     max-width: 400px;
-    margin: 0 auto;
+    
     background-color: var(--fundo);
     color: var(--texto);
     
@@ -25,7 +25,7 @@ body {
 
 main {
     text-align: center; 
-    
+    margin: 0 auto;
     font-family: 'Montserrat', sans-serif;
    
       
