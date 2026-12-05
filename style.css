@@ -1,3 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+
+:root {
+    --marfim: #F8F4EC;
+    --champagne: #E9DFCF;
+    --dourado: #B58A55;
+    --marrom: #98744D;
+    --preto: #292724;
+}
 * {
     margin: 0;
     padding: 0;
@@ -5,23 +15,40 @@
 
 body {
     width: 100%;
-    max-width: 430px;
+    max-width: 400px;
     margin: 0 auto;
     background-color: rgba(233, 205, 82, 0.301);
     
 }
 
 main {
-    text-align: center;
+    text-align: center; 
     min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
     
+}
+
+.imagem_top {
+    width: 300px;
 }
 
 main h1 {
     font-size: 15px;
-    padding-bottom: 35px;
+    padding-bottom: 25px;
+    font-weight: 300;
+    letter-spacing: 6px;
+    color: var(--dourado);
 }
 
 main img {
-    width: 300px;
+    width: 250px;
+    
+}
+
+main h2 {
+    margin: 20px 0px 10px 0px;
+    letter-spacing: 3px;
+    color: var(--marrom);
+    font-size: 60px;
+    font-family: 'Dancing Script', cursive;
 }
