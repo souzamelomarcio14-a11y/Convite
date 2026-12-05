@@ -17,7 +17,7 @@
 body {
     width: 100%;
     max-width: 400px;
-    
+    margin: 0 auto;
     background-color: var(--fundo);
     color: var(--texto);
     
@@ -25,7 +25,6 @@ body {
 
 main {
     text-align: center; 
-    margin: 0 auto;
     font-family: 'Montserrat', sans-serif;
    
       
@@ -51,7 +50,7 @@ main img {
 
 main h2 {
     margin-bottom: 10px;
-    letter-spacing: 3px;
+    
     color: var(--dourado);
     font-size: 60px;
     font-family: 'Dancing Script', cursive;
