@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+    background-color: rgba(233, 205, 82, 0.301);
+    
+}
+
+main {
+    text-align: center;
+    min-height: 100vh;
+    
+}
+
+main h1 {
+    font-size: 15px;
+    padding-bottom: 35px;
+}
+
+main img {
+    width: 300px;
+}
