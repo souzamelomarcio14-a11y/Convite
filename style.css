@@ -25,7 +25,7 @@ body {
 
 main {
     text-align: center; 
-    min-height: 100vh;
+    
     font-family: 'Montserrat', sans-serif;
    
       
@@ -67,7 +67,7 @@ main h3 {
 main button {
     border: none;
     background-color: var(--dourado);
-    padding: 15px;
+    padding: 15px 40px;
     margin-bottom: 25px;
     border-radius: 20px;
     color: white;
