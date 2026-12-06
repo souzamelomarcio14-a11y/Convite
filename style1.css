@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+:root {
+    --fundo: #FFF3C9;
+    --dourado: #A77B50;
+    --marrom: #725137;
+    --texto: #3D332A;
+    --detalhes: #D9B985;
+    --branco: #FFFFFF;
+}
+
+body {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--fundo);
+    margin: 0 auto;
+    text-align: center;
+
+}
+
+main {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--marrom);
+}
+
+main .p1 {
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: var(--marrom);
+    letter-spacing: 5px;
+
+}
+
+main .p2 {
+    margin: 15px 0px 20px 0px;
+    letter-spacing: 5px;
+    font-size: 12px;
+
+}
+
+main .divisor1 {
+    width: 350px;
+}
+
+main .decoracao1 {
+    width: 130px;
+}
